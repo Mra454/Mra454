@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm Mikey Alexander
 
-<!--
-**Mra454/Mra454** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Entrepreneur and builder making software at the intersection of AI, social connection, and production tooling. Based in Brooklyn, NY.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm building
+
+**[VISMU](https://github.com/Mra454)** · A privacy-first biofeedback desktop app that uses webcam-derived signals for ambient posture and movement feedback. No wearables, no cloud, just your camera and real-time awareness.
+
+**[Knock](https://knockapp.app)** · An anonymous proximity-based social app for connecting with people in public spaces. Currently in TestFlight beta. [@knocknearby](https://instagram.com/knocknearby)
+
+**[Apex Bid](https://github.com/Mra454)** · Quoting and bidding software purpose-built for film and commercial production. Location-aware rate intelligence, role databases across AICP commercial and film/episodic formats.
+
+**[Vibefix](http://vibefix.net)** · I fix broken AI-built apps. If you used Lovable, Bolt, Cursor, or Replit and your app looks right but doesn't work right, I get it to production in 48-72 hours. Auth, payments, security, deployment, mobile.
+
+---
+
+### Tech stack
+
+`Python` · `React` · `TypeScript` · `React Native` · `Node.js` · `Claude Code` · `AI-assisted development`
+
+---
+
+### Background
+
+I come from commercial video production and somatic coaching, which means I think a lot about systems, embodiment, and how people actually experience the tools they use. Now I spend most of my time writing code and shipping products.
+
+---
+
+### Get in touch
+
+[vibefix.net](http://vibefix.net) · [mikey@vibefix.net](mailto:mikey@vibefix.net)
