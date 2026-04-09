@@ -12,7 +12,7 @@ Entrepreneur and builder making software at the intersection of AI, social conne
 
 **[Apex Bid](https://github.com/Mra454)** · Quoting and bidding software purpose-built for film and commercial production. Location-aware rate intelligence, role databases across AICP commercial and film/episodic formats.
 
-**[Vibefix](http://vibefix.net)** · I fix broken AI-built apps. If you used Lovable, Bolt, Cursor, or Replit and your app looks right but doesn't work right, I get it to production in 48-72 hours. Auth, payments, security, deployment, mobile.
+**[StackStitch](https://stackstitch.com)** · I fix broken AI-built apps. If you used Lovable, Bolt, Cursor, or Replit and your app looks right but doesn't work right, I get it to production in 48-72 hours. Auth, payments, security, deployment, mobile.
 
 ---
 
@@ -30,4 +30,4 @@ I come from commercial video production and somatic coaching, which means I thin
 
 ### Get in touch
 
-[vibefix.net](http://vibefix.net) · [mikey@vibefix.net](mailto:mikey@vibefix.net)
+[stackstitch.com](https://stackstitch.com) · [mikey@stackstitch.com](mailto:mikey@stackstitch.com)
